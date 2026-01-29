@@ -74,3 +74,10 @@ All behavior is controlled via `config.py`, using namespaced configuration class
 - ✅ End-to-end RAG pipeline  
 - ✅ Trust evaluation (groundedness + relevance)  
 - 🏷️ Tagged as **RAG v1**
+
+---
+## Data Handling
+Sample documents are intentionally excluded from version control.
+Documents are expected to be loaded at runtime.
+
+---
